@@ -1,0 +1,30 @@
+{
+  "name": "대박 식당 · Jackpot Diner",
+  "short_name": "대박 식당",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#2a120d",
+  "theme_color": "#2a120d",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "description": "레버를 당겨 요리하고, 배고픈 괴물들을 배불리 먹이세요! Pull the lever, cook, feed the monsters!",
+  "lang": "ko"
+}
